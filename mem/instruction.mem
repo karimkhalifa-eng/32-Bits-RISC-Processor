@@ -31,6 +31,6 @@ AC030004 // 0x74: sw 3 0 4             -> Mem[1] = 15
 C2D70000 // 0x78: lwinc 23 22 0        -> $23 = Mem[4] = 15, $22 = 8
 C2D8FFFC // 0x7C: lwinc 24 22 -4       -> $24 = Mem[4] = 15, $22 = 12
 0C000023 // 0x80: jal SUB              -> $31 = return address, jump to SUB
-20190001 // 0x84: addi 25 0 1          -> $25 = 1 (runs after jr returns)
+20190001 // 0x84: addi 25 0 1          -> $25 = 1 (runs after jr return)
 08000022 // 0x88: j HALT               -> halt loop
 03E00008 // 0x8C: jr 31                -> return to caller
