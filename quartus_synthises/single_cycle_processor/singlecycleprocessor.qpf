@@ -19,12 +19,12 @@
 #
 # Quartus Prime
 # Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
-# Date created = 18:19:27  December 17, 2026
+# Date created = 11:11:46  December 26, 2026
 #
 # -------------------------------------------------------------------------- #
 
 QUARTUS_VERSION = "25.1"
-DATE = "18:19:27  December 17, 2026"
+DATE = "11:11:46  December 26, 2026"
 
 # Revisions
 
